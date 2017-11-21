@@ -18,8 +18,6 @@ As considerações relevantes e que podem acrescentar no desenvolvimento do sist
 
 > Não tem limite de de capacidade no cadastro;
 
-> Muito interessante identificar o bloco e o prédio pelo número do AP;
-
 3. Atribuir um Aluno/Morador à um Apartamento
 
 > Não fica claro que é necessário entrar em detalhes do apartamento para cadastrar um novo morador
