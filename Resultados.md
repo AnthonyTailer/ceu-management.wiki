@@ -39,3 +39,5 @@ As considerações relevantes e que podem acrescentar no desenvolvimento do sist
 > Troca de moradores está trocando o "tipo de vagas" do apartamento, podendo ser alterado de masculino para misto.
 
 Os gráficos de comparação entre as respostas estão disponíveis em: [http://bit.ly/2izHnmG](http://bit.ly/2izHnmG)
+
+**Para cada bug e consideração avaliada como relevante será criada uma issue nesse repositório**
