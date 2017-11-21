@@ -13,11 +13,11 @@ Estes testes tiveram como fito avaliar a usabilidade de forma à receber um feed
 O conjunto de teste de usabilidade consistia em 6 etapas,cada uma com seus devidos passos como descrito abaixo.
 
 **1. Cadastro de um Aluno/Morador**
-    * Acessar o sistema.
-    * Selecionar a guia Alunos/Moradores ou o card "Alunos" na dashboard do sistema.
-    * Na tela de listagem de moradores selecionar a opção de cadastro.
-    * Escolher o tipo de cadastro
-    * Preencher o formulário de cadastro
+    *Acessar o sistema.
+    *Selecionar a guia Alunos/Moradores ou o card "Alunos" na dashboard do sistema.
+    *Na tela de listagem de moradores selecionar a opção de cadastro.
+    *Escolher o tipo de cadastro
+    *Preencher o formulário de cadastro
 
 **2. Cadastro de um Apartamento**
 2.1. Acessar o sistema.
