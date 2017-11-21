@@ -46,11 +46,11 @@ O conjunto de teste de usabilidade consistia em 6 etapas,cada uma com seus devid
 + Na tela de listagem de blocos selecionar detalhes do apartamento .
 + Dentro da aba de detalhes selecionar a opção de alterar um morador já cadastrado
 + Depois de selecionar a opção de alteração, escolha a opção de alteração
-++ Opção 1 - Troca para apartamento com vagas
-+++ Selecione o apartamento com vagas disponíveis e clique no botão trocar.
-++ Opção 2 - Troca entre moradores
-+++ Selecione o apartamento do outro morador.
-+++ Selecione o morador e clique no botão trocar.
++ + Opção 1 - Troca para apartamento com vagas
++ + + Selecione o apartamento com vagas disponíveis e clique no botão trocar.
++ + Opção 2 - Troca entre moradores
++ + + Selecione o apartamento do outro morador.
++ + + Selecione o morador e clique no botão trocar.
 
 **6. Pesquisa de apartamentos vagos**
 + Acessar o sistema.
