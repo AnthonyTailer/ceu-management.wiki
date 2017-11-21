@@ -1,0 +1,1 @@
+Os usuários alvo destes testes foram os próprios alunos participantes da disciplina. Cada grupo teve como objetivo realizar as etapas de teste nos sistemas desenvolvidos por outros 3 grupos. O perfil de todos os candidatos ao teste pode ser definido como: "Usuários não leigos, com conhecimentos em informática em geral e com idade entre 20 à 40".   
