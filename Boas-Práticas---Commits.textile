@@ -7,7 +7,7 @@ Mudanças a serem submetidas:
 	modified:   backend/app/Http/Controllers/ApartamentController.php
 	modified:   backend/app/Http/Controllers/UsersController.php
 ### 2 Arquivos modificados - 14 adições e 18 deleções
-!http://ap.imagensbrasil.org/image/dsH7NR!
+![Img 1](http://ap.imagensbrasil.org/image/dsHiTv)
 
 ## commit 334898a906dc49f620ac212086e0ab9b86d887c8
 ### Mensagem:
