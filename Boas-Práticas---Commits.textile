@@ -22,4 +22,4 @@ seja feita a verificação para determinada rota.
 	modified:   backend/app/Http/Middleware/CheckAdmin.php
 	modified:   backend/routes/api.php
 ### 4 Arquivos modificados - 90 adições e 50 deleções
-!http://ap.imagensbrasil.org/image/dsH7NR!
+!http://ap.imagensbrasil.org/image/dsHiTv!
